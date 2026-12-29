@@ -1,19 +1,26 @@
-# English catalogue candidates — pending edition review
+# English catalogue — published editions and candidate backlog
 
-These works are strong candidates for Litera's English-language collection. This is a research shortlist, not a legal clearance or a published download catalogue.
+This file is a catalogue register, not a legal opinion. The public download assets are in the GitHub Releases linked below. The repository Git branch contains documentation only.
 
-| Work | Author | Death year | Candidate source | Status |
-|---|---|---:|---|---|
-| Pride and Prejudice | Jane Austen | 1817 | Project Gutenberg eBook 1342 | Existing Litera record; source file edition must be checked before mirroring |
-| Alice's Adventures in Wonderland | Lewis Carroll | 1898 | Project Gutenberg eBook 11 | Existing Litera record; source file edition must be checked before mirroring |
-| The Adventures of Sherlock Holmes | Arthur Conan Doyle | 1930 | Project Gutenberg eBook 1661 | Existing Litera record; source file edition must be checked before mirroring |
-| Moby-Dick; or, The Whale | Herman Melville | 1891 | Project Gutenberg eBook 15 | Existing Litera record; source file edition must be checked before mirroring |
-| Frankenstein; or, The Modern Prometheus | Mary Shelley | 1851 | Project Gutenberg catalogue | Candidate; verify exact ebook and edition |
-| The Time Machine | H. G. Wells | 1946 | Project Gutenberg catalogue | Candidate; verify exact ebook and edition |
-| The Wonderful Wizard of Oz | L. Frank Baum | 1919 | Project Gutenberg catalogue | Candidate; verify exact ebook and edition |
+## Published English editions
+
+| Release | Works | Status |
+|---|---|---|
+| [litera-catalog-2026-12-26](https://github.com/Litera-live/Litera-books/releases/tag/litera-catalog-2026-12-26) | Pride and Prejudice; Alice's Adventures in Wonderland; The Adventures of Sherlock Holmes; Moby-Dick; Frankenstein; Dracula; The Time Machine; The Wonderful Wizard of Oz | Eight English EPUB assets published 26 December 2026. |
+| [litera-english-expansion-2026-12-29-batch01](https://github.com/Litera-live/Litera-books/releases/tag/litera-english-expansion-2026-12-29-batch01) | Jane Eyre; The Princess and the Goblin; Treasure Island; The Hound of the Baskervilles; The History of the Peloponnesian War; Thoughts of Marcus Aurelius Antoninus; Paradise Lost; On the Origin of Species | Eight EPUBs and eight matching source TXT files, plus licence and batch notes, published 29 December 2026. |
+
+The expansion release includes no cover images, illustrations, maps, diagrams, photographs, or other visual materials. Its rights review is expressly limited to Uzbekistan, the United Kingdom, the European Union, and the United States; do not describe it as worldwide clearance. Preserve the Project Gutenberg notices and complete licence when redistributing assets from that release.
+
+## Candidate backlog — not yet published here
+
+| Work | Author | Candidate source | Next review |
+|---|---|---|---|
+| The Secret Garden | Frances Hodgson Burnett | Project Gutenberg / verified historic edition | Identify exact edition and confirm territorial rights |
+| The Railway Children | E. Nesbit | Project Gutenberg / verified historic edition | Check text completeness and source notices |
+| The Wind in the Willows | Kenneth Grahame | Project Gutenberg / verified historic edition | Check exact source edition and territorial terms |
+| The Jungle Book | Rudyard Kipling | Project Gutenberg / verified historic edition | Review stories, illustrations, and edition-specific rights |
+| The Call of the Wild | Jack London | Project Gutenberg / verified historic edition | Confirm exact source file and territorial rights |
 
 ## Mandatory review before upload
 
-Uzbekistan's current copyright term is generally life of the author plus 70 years, calculated from 1 January following the relevant event. Check the work's country of origin and any applicable treaty or restoration rules. A public-domain conclusion for the underlying work does not automatically clear a later translation, cover, illustrations, introduction, annotations, or typesetting. Project Gutenberg also requires non-US users to check local law and its license/trademark rules.
-
-No binaries are published by this shortlist. Publish only after the exact source file and edition are reviewed and documented.
+A public-domain conclusion for the underlying work does not automatically clear a later translation, cover, illustrations, introduction, annotations, typography, or editorial material. For every release, record the exact source, edition, file checksum, licence/legal basis, attribution, modification notice, and explicit territories. Do not upload a file while any material component or territorial right remains unresolved.
