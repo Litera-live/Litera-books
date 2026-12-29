@@ -30,3 +30,8 @@ Do not use a release page URL as a file URL. Verify the current release notes, a
 ## Publication rule
 
 A public GitHub Release is downloadable by anyone. Publish only the exact text edition and all included materials after their separate rights and integrity checks pass. Public accessibility, an author's public-domain status, or a retailer/library listing is not by itself permission to redistribute a modern edition, translation, cover, illustration, scan, or other component.
+
+
+## Candidate research batch
+
+[Batch 01 — 20 classic-literature candidates](BATCH-01-CANDIDATES.md). This is a research shortlist only, not publication clearance. Every exact source file, in-book notice, territorial term, checksum, and included component must pass review before upload.
