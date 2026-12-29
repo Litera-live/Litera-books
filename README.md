@@ -1,15 +1,32 @@
-# Litera — English book files
+# Litera — English-language book editions
 
-Public downloads for English-language editions in the Litera catalogue.
+This public repository contains only English-language book editions and the documentation needed to identify and use those editions. The language category is determined by the actual text of the edition, not by a reader's Litera website-interface language.
 
-## Rules
-- Store book binaries as GitHub Release assets, not as ordinary Git history files.
-- Upload only works and specific editions cleared for redistribution in the Republic of Uzbekistan.
-- Check modern translations, illustrations, introductions, annotations, typography/layout, and editorial material separately from the underlying work.
-- Preserve the source text, title, language, author attribution, and edition provenance.
-- Keep Litera application code, databases, settings, user data, and secrets out of this repository.
+## Repository boundary
 
-## Asset URL
-`https://github.com/Litera-live/Litera-books/releases/download/TAG/FILENAME.epub`
+- The Git branch contains repository guidance and catalog documentation.
+- Book files and edition-specific accompanying materials are published as GitHub Release assets, not committed to ordinary Git history.
+- Put an edition here only when its text is English. Russian-language editions belong in [Litera--](https://github.com/Litera-live/Litera--); Uzbek-language editions belong in [Litera-kitoblari](https://github.com/Litera-live/Litera-kitoblari).
+- A cover, scan, supplement, source transcription, or licence notice associated with a specific edition belongs with that edition's language category, and only when redistribution of that exact material is authorized.
+- Never place Litera application code, databases, configuration, secrets, user uploads, or private data in this repository.
 
-No book assets have been published yet.
+## Published releases
+
+| Release | Published | Contents |
+| --- | --- | --- |
+| [litera-catalog-2026-12-26](https://github.com/Litera-live/Litera-books/releases/tag/litera-catalog-2026-12-26) | 26 December 2026 | Eight English EPUB editions: Pride and Prejudice; Alice's Adventures in Wonderland; The Adventures of Sherlock Holmes; Moby-Dick; Frankenstein; Dracula; The Time Machine; The Wonderful Wizard of Oz. |
+| [litera-english-expansion-2026-12-29-batch01](https://github.com/Litera-live/Litera-books/releases/tag/litera-english-expansion-2026-12-29-batch01) | 29 December 2026 | Eight English EPUB editions, eight matching source TXT files, the complete Project Gutenberg licence, and batch notes (18 assets). |
+
+The expansion batch covers Jane Eyre, The Princess and the Goblin, Treasure Island, The Hound of the Baskervilles, The History of the Peloponnesian War, Thoughts of Marcus Aurelius Antoninus, Paradise Lost, and On the Origin of Species.
+
+## Download URL
+
+Use the direct asset URL shown on the relevant release page:
+
+https://github.com/Litera-live/Litera-books/releases/download/TAG/FILENAME
+
+Do not use a release page URL as a file URL. Verify the current release notes, asset checksum, source attribution, licence notices, and territorial scope before reusing an asset. The 29 December 2026 expansion rights review is expressly limited to Uzbekistan, the United Kingdom, the European Union, and the United States; it is not a worldwide rights representation.
+
+## Publication rule
+
+A public GitHub Release is downloadable by anyone. Publish only the exact text edition and all included materials after their separate rights and integrity checks pass. Public accessibility, an author's public-domain status, or a retailer/library listing is not by itself permission to redistribute a modern edition, translation, cover, illustration, scan, or other component.
