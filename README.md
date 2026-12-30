@@ -48,3 +48,7 @@ The English-language edition of Alexander Pushkin's **The Fountain of Bakhchisar
 ## New trilingual work — 31 December 2026
 
 Anton Chekhov's **The Huntsman**, translated into English by Constance Garnett, is published in [litera-chekhov-the-huntsman-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-huntsman-2026-12-31). The text is the titular story only, extracted from Project Gutenberg eBook 1944 and identified against the 1918 Macmillan volume The Tales of Chekhov, Vol. VI. The release contains EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and checksums. Rights are assessed for the United States, United Kingdom/EU and Uzbekistan only; no worldwide representation is made.
+
+## New trilingual work — 31 December 2026
+
+Anton Chekhov's **The Old House**, translated into English by Constance Garnett, is published in [litera-chekhov-the-old-house-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-old-house-2026-12-31). The release contains only this story, extracted from Project Gutenberg eBook 13417 and identified against the 1922 London Chatto & Windus source volume, The Tales of Tchehov, Vol. XII. It includes EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and checksums. The territorial rights assessment is limited to the United States, United Kingdom/EU and Uzbekistan.
