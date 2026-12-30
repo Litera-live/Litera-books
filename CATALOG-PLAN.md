@@ -42,3 +42,9 @@ A public-domain conclusion for the underlying work does not automatically clear 
 | Release | Work | Status |
 |---|---|---|
 | [litera-chekhov-the-old-house-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-old-house-2026-12-31) | Anton Chekhov, The Old House (Constance Garnett translation; 1922 source volume) | EPUB + TXT + original Litera cover + source/rights and checksum files published. Gutenberg eBook 13417; rights assessment limited to the United States, United Kingdom/EU and Uzbekistan. |
+
+## 31 December 2026 — new English edition
+
+| Release | Work | Status |
+|---|---|---|
+| [litera-chekhov-anna-on-the-neck-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31) | Anton Chekhov, Anna on the Neck (Constance Garnett, 1917 anthology) | Standalone EPUB + TXT + original Litera cover + source/rights and checksum files published. Gutenberg eBook 13413; rights assessed for USA, UK/EU and Uzbekistan only. |

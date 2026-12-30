@@ -52,3 +52,7 @@ Anton Chekhov's **The Huntsman**, translated into English by Constance Garnett, 
 ## New trilingual work — 31 December 2026
 
 Anton Chekhov's **The Old House**, translated into English by Constance Garnett, is published in [litera-chekhov-the-old-house-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-old-house-2026-12-31). The release contains only this story, extracted from Project Gutenberg eBook 13417 and identified against the 1922 London Chatto & Windus source volume, The Tales of Tchehov, Vol. XII. It includes EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and checksums. The territorial rights assessment is limited to the United States, United Kingdom/EU and Uzbekistan.
+
+## New trilingual work — 31 December 2026
+
+Anton Chekhov's **Anna on the Neck**, translated by Constance Garnett, is published in [litera-chekhov-anna-on-the-neck-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31). This is a standalone story extracted from Project Gutenberg eBook 13413 and identified with Garnett's 1917 collection The Party and Other Stories. The release includes EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and SHA-256 checksums. Rights are assessed for USA, UK/EU and Uzbekistan only.
