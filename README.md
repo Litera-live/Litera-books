@@ -35,3 +35,8 @@ A public GitHub Release is downloadable by anyone. Publish only the exact text e
 ## Candidate research batch
 
 [Batch 01 — 20 classic-literature candidates](BATCH-01-CANDIDATES.md). This is a research shortlist only, not publication clearance. Every exact source file, in-book notice, territorial term, checksum, and included component must pass review before upload.
+
+
+## Original Litera cover artwork
+
+See [COVER-ARTWORK.md](COVER-ARTWORK.md) for the owner-approved original English cover assets, exact SHA-256 checksums, and usage scope.
