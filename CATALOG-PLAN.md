@@ -30,3 +30,9 @@ A public-domain conclusion for the underlying work does not automatically clear 
 | Release | Work | Status |
 |---|---|---|
 | [litera-pushkin-bakhchisaray-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-pushkin-bakhchisaray-2026-12-31) | Alexander Pushkin, The Fountain of Bakhchisaray (William D. Lewis translation) | EPUB and TXT published; includes original Litera cover, source/rights record, release notes and SHA-256 checksums. Gutenberg eBook 8192; public-domain determination recorded for the United States only. |
+
+## 31 December 2026 — new English edition
+
+| Release | Work | Status |
+|---|---|---|
+| [litera-chekhov-the-huntsman-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-huntsman-2026-12-31) | Anton Chekhov, The Huntsman (Constance Garnett translation; 1918 source volume) | EPUB + TXT + original Litera cover + source/rights and checksum files published. Project Gutenberg eBook 1944; rights assessment limited to the United States, United Kingdom/EU and Uzbekistan. |

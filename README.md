@@ -44,3 +44,7 @@ See [COVER-ARTWORK.md](COVER-ARTWORK.md) for the owner-approved original English
 ## New trilingual work — 31 December 2026
 
 The English-language edition of Alexander Pushkin's **The Fountain of Bakhchisaray**, translated by William D. Lewis (Philadelphia, 1849), is published in [litera-pushkin-bakhchisaray-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-pushkin-bakhchisaray-2026-12-31). The release contains EPUB, TXT, an original Litera cover, source/rights notes, release notes and SHA-256 checksums. Text is extracted from Project Gutenberg eBook 8192 and includes only the titular Pushkin poem. Project Gutenberg identifies the source as public domain in the United States; this is not a blanket worldwide rights statement.
+
+## New trilingual work — 31 December 2026
+
+Anton Chekhov's **The Huntsman**, translated into English by Constance Garnett, is published in [litera-chekhov-the-huntsman-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-huntsman-2026-12-31). The text is the titular story only, extracted from Project Gutenberg eBook 1944 and identified against the 1918 Macmillan volume The Tales of Chekhov, Vol. VI. The release contains EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and checksums. Rights are assessed for the United States, United Kingdom/EU and Uzbekistan only; no worldwide representation is made.
