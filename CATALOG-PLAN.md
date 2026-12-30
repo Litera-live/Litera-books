@@ -24,3 +24,9 @@ The expansion release includes no cover images, illustrations, maps, diagrams, p
 ## Mandatory review before upload
 
 A public-domain conclusion for the underlying work does not automatically clear a later translation, cover, illustrations, introduction, annotations, typography, or editorial material. For every release, record the exact source, edition, file checksum, licence/legal basis, attribution, modification notice, and explicit territories. Do not upload a file while any material component or territorial right remains unresolved.
+
+## 31 December 2026 — new English edition
+
+| Release | Work | Status |
+|---|---|---|
+| [litera-pushkin-bakhchisaray-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-pushkin-bakhchisaray-2026-12-31) | Alexander Pushkin, The Fountain of Bakhchisaray (William D. Lewis translation) | EPUB and TXT published; includes original Litera cover, source/rights record, release notes and SHA-256 checksums. Gutenberg eBook 8192; public-domain determination recorded for the United States only. |

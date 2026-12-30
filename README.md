@@ -40,3 +40,7 @@ A public GitHub Release is downloadable by anyone. Publish only the exact text e
 ## Original Litera cover artwork
 
 See [COVER-ARTWORK.md](COVER-ARTWORK.md) for the owner-approved original English cover assets, exact SHA-256 checksums, and usage scope.
+
+## New trilingual work — 31 December 2026
+
+The English-language edition of Alexander Pushkin's **The Fountain of Bakhchisaray**, translated by William D. Lewis (Philadelphia, 1849), is published in [litera-pushkin-bakhchisaray-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-pushkin-bakhchisaray-2026-12-31). The release contains EPUB, TXT, an original Litera cover, source/rights notes, release notes and SHA-256 checksums. Text is extracted from Project Gutenberg eBook 8192 and includes only the titular Pushkin poem. Project Gutenberg identifies the source as public domain in the United States; this is not a blanket worldwide rights statement.
