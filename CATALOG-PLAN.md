@@ -48,3 +48,10 @@ A public-domain conclusion for the underlying work does not automatically clear 
 | Release | Work | Status |
 |---|---|---|
 | [litera-chekhov-anna-on-the-neck-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31) | Anton Chekhov, Anna on the Neck (Constance Garnett, 1917 anthology) | Standalone EPUB + TXT + original Litera cover + source/rights and checksum files published. Gutenberg eBook 13413; rights assessed for USA, UK/EU and Uzbekistan only. |
+
+## 31 December 2026 — new English editions
+
+| Release | Work | Status |
+|---|---|---|
+| [litera-chekhov-woe-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-woe-2026-12-31) | Anton Chekhov, Woe (R. E. C. Long, 1908 source volume) | EPUB + TXT + original Litera cover + rights and checksum files; CC BY-SA transcription layer. |
+| [litera-chekhov-vanka-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-vanka-2026-12-31) | Anton Chekhov, Vanka (Constance Garnett, 1922 source volume) | EPUB + TXT + original Litera cover + rights and checksum files; CC BY-SA transcription layer. |

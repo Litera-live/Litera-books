@@ -56,3 +56,8 @@ Anton Chekhov's **The Old House**, translated into English by Constance Garnett,
 ## New trilingual work — 31 December 2026
 
 Anton Chekhov's **Anna on the Neck**, translated by Constance Garnett, is published in [litera-chekhov-anna-on-the-neck-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-anna-on-the-neck-2026-12-31). This is a standalone story extracted from Project Gutenberg eBook 13413 and identified with Garnett's 1917 collection The Party and Other Stories. The release includes EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and SHA-256 checksums. Rights are assessed for USA, UK/EU and Uzbekistan only.
+
+## New trilingual works — 31 December 2026
+
+- Anton Chekhov, **Woe** (R. E. C. Long translation, 1908 source volume): [release](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-woe-2026-12-31). Story-only extraction; Wikisource transcription layer and Litera adaptation CC BY-SA 4.0.
+- Anton Chekhov, **Vanka** (Constance Garnett translation, 1922 source volume): [release](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-vanka-2026-12-31). Story-only extraction; Wikisource transcription layer and Litera adaptation CC BY-SA 4.0.
