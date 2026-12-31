@@ -55,3 +55,9 @@ A public-domain conclusion for the underlying work does not automatically clear 
 |---|---|---|
 | [litera-chekhov-woe-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-woe-2026-12-31) | Anton Chekhov, Woe (R. E. C. Long, 1908 source volume) | EPUB + TXT + original Litera cover + rights and checksum files; CC BY-SA transcription layer. |
 | [litera-chekhov-vanka-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-vanka-2026-12-31) | Anton Chekhov, Vanka (Constance Garnett, 1922 source volume) | EPUB + TXT + original Litera cover + rights and checksum files; CC BY-SA transcription layer. |
+
+## 31 December 2026 — new English edition
+
+| Release | Work | Status |
+|---|---|---|
+| [litera-chekhov-the-helpmate-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-helpmate-2026-12-31) | Anton Chekhov, The Helpmate (Constance Garnett; Macmillan source volume, 1916/1917) | EPUB + TXT + original Litera cover + source/rights and checksum files; Wikisource transcription layer CC BY-SA 4.0. |

@@ -61,3 +61,7 @@ Anton Chekhov's **Anna on the Neck**, translated by Constance Garnett, is publis
 
 - Anton Chekhov, **Woe** (R. E. C. Long translation, 1908 source volume): [release](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-woe-2026-12-31). Story-only extraction; Wikisource transcription layer and Litera adaptation CC BY-SA 4.0.
 - Anton Chekhov, **Vanka** (Constance Garnett translation, 1922 source volume): [release](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-vanka-2026-12-31). Story-only extraction; Wikisource transcription layer and Litera adaptation CC BY-SA 4.0.
+
+## New trilingual work — 31 December 2026
+
+Anton Chekhov's **The Helpmate**, translated by Constance Garnett in the 1916/1917 Macmillan volume The Tales of Chekhov, Vol. I, is published in [litera-chekhov-the-helpmate-2026-12-31](https://github.com/Litera-live/Litera-books/releases/tag/litera-chekhov-the-helpmate-2026-12-31). The release contains the story-only text, EPUB, TXT, original Litera cover artwork, source/rights notes, release notes and checksums. The Wikisource transcription layer and Litera adaptation are CC BY-SA 4.0; underlying Garnett translation rights are assessed for the USA, UK/EU and Uzbekistan only.
